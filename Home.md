@@ -10,3 +10,4 @@ Also the view controller's background is changed based on dominant color of the 
 The app needs further improvements no doubt, but it was fun to create this one.
 
 Here is the app screenshot/Gif:
+![](https://github.com/Ayyanchira/AppleRSSFeed/blob/master/ezgif.com-resize.gif)
